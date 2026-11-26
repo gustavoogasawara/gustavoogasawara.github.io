@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Gustavo Akio Ogasawara, plant circadian biology, agronomy and science communication.">
+  <title>Gustavo Akio Ogasawara | Research portfolio</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f8f6ef;
+      --ink: #172c24;
+      --green: #285a46;
+      --muted: #475d52;
+      --line: #c4cfc3;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 1.05rem/1.65 system-ui, sans-serif; }
+    .wrap { width: min(100% - 2.5rem, 66rem); margin-inline: auto; }
+    nav { display: flex; flex-wrap: wrap; gap: .5rem 1.6rem; padding-block: 1.3rem; border-bottom: 1px solid var(--line); }
+    a { color: var(--green); text-underline-offset: .22em; }
+    a:hover { text-decoration-thickness: .15em; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+    .hero { padding-block: clamp(3.5rem, 10vw, 8rem); }
+    h1, h2 { font-family: Georgia, serif; font-weight: 400; line-height: 1.03; margin: 0; }
+    h1 { font-size: clamp(3.1rem, 9vw, 7.1rem); letter-spacing: -.055em; max-width: 12ch; }
+    h2 { font-size: clamp(2rem, 5vw, 3rem); letter-spacing: -.035em; }
+    h3 { font-size: 1.2rem; line-height: 1.35; margin: 0; }
+    p { max-width: 63ch; }
+    .field { font-size: .85rem; color: var(--green); letter-spacing: .13em; text-transform: uppercase; font-weight: 700; }
+    .intro { font-size: clamp(1.1rem, 2.2vw, 1.4rem); max-width: 48ch; margin-bottom: 0; }
+    section { padding-block: clamp(2rem, 5vw, 3.5rem); border-top: 1px solid var(--line); display: grid; grid-template-columns: 1fr 2fr; gap: 1.25rem 3rem; }
+    section p:first-child { margin-top: 0; }
+    section p:last-child { margin-bottom: 0; }
+    article { background: #e7eee3; padding: 1.5rem; border-left: 3px solid var(--green); margin-top: 1.5rem; }
+    .meta { color: var(--muted); font-size: .93rem; margin: .45rem 0 .7rem; }
+    .links { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: .65rem 1.25rem; }
+    footer { border-top: 1px solid var(--line); padding-block: 1.35rem; color: var(--muted); font-size: .9rem; }
+    @media (max-width: 42rem) { section { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <!-- Para editar, procure pelos comentários EDITAR. Abra este arquivo no navegador para conferir. -->
+  <div class="wrap">
+    <nav aria-label="Portfolio navigation">
+      <a href="#research">Research</a>
+      <a href="#contact">CV &amp; contact</a>
+    </nav>
+
+    <main>
+      <header class="hero">
+        <!-- EDITAR: nome, área e apresentação. Atualize também title e description no início do arquivo. -->
+        <p class="field">Plant science &amp; agronomy</p>
+        <h1>Gustavo Akio Ogasawara</h1>
+        <p class="intro">I study how plants keep time and how their circadian rhythms can help us make better decisions in agriculture.</p>
+      </header>
+
+      <section id="research" aria-labelledby="research-heading">
+        <h2 id="research-heading">Research</h2>
+        <div>
+          <!-- EDITAR: apresentação da pesquisa e publicação em destaque. -->
+          <p>I am an agronomist with a PhD in Biochemistry from the University of São Paulo (IQ-USP). My research explores how the plant circadian clock shapes herbicide responses, including how sensitivity to glyphosate varies with application time. During my doctorate, I worked with the Dodd Lab at the John Innes Centre in Norwich, UK.</p>
+          <article>
+            <h3>Using plant circadian programs to optimize agrochemical use</h3>
+            <p class="meta">Gustavo Akio Ogasawara, Carlos Takeshi Hotta and Antony N. Dodd · <i>New Phytologist</i> · 2025</p>
+            <a href="https://doi.org/10.1111/nph.70346">Read the article</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" aria-labelledby="contact-heading">
+        <h2 id="contact-heading">CV &amp; contact</h2>
+        <div>
+          <ul class="links">
+            <li><a href="https://orcid.org/0000-0001-9417-5001">ORCID</a></li>
+            <!-- EDITAR: retire as marcas de comentário das linhas abaixo após inserir seus dados.
+            <li><a href="cv.pdf">Download CV (PDF)</a></li>
+            <li><a href="https://lattes.cnpq.br/SEU_ID">Lattes CV</a></li>
+            <li><a href="mailto:SEU_EMAIL">Email</a></li>
+            Se incluir o CV, envie o arquivo cv.pdf junto com index.html para o GitHub.
+            -->
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer>Gustavo Akio Ogasawara</footer>
+  </div>
+</body>
+</html>
