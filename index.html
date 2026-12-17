@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Gustavo Akio Ogasawara, plant circadian biology, agronomy and science communication.">
+  <meta name="description" content="Gustavo Akio Ogasawara, agronomist and biochemist researching plant circadian biology, herbicide responses and agricultural applications.">
   <title>Gustavo Akio Ogasawara | Research portfolio</title>
   <style>
     :root {
@@ -33,23 +33,34 @@
     section p:first-child { margin-top: 0; }
     section p:last-child { margin-bottom: 0; }
     article { background: #e7eee3; padding: 1.5rem; border-left: 3px solid var(--green); margin-top: 1.5rem; }
+    article + article { margin-top: 1rem; }
     .meta { color: var(--muted); font-size: .93rem; margin: .45rem 0 .7rem; }
     .links { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: .65rem 1.25rem; }
+    .plain-list { margin: .5rem 0 0; padding-left: 1.2rem; }
+    .plain-list li { margin-bottom: .35rem; }
+    .job, .degree { margin-bottom: 1.5rem; }
+    .job:last-child, .degree:last-child { margin-bottom: 0; }
+    .job h3, .degree h3 { font-size: 1.05rem; }
+    .job p, .degree p { margin: .35rem 0 0; }
+    .contact-line { margin: .35rem 0; }
     footer { border-top: 1px solid var(--line); padding-block: 1.35rem; color: var(--muted); font-size: .9rem; }
     @media (max-width: 42rem) { section { grid-template-columns: 1fr; } }
   </style>
 </head>
 <body>
-  <!-- Para editar, procure pelos comentários EDITAR. Abra este arquivo no navegador para conferir. -->
+  <!-- Edit the sections below to keep your portfolio up to date. -->
   <div class="wrap">
     <nav aria-label="Portfolio navigation">
       <a href="#research">Research</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#publications">Publications</a>
       <a href="#contact">CV &amp; contact</a>
     </nav>
 
     <main>
       <header class="hero">
-        <!-- EDITAR: nome, área e apresentação. Atualize também title e description no início do arquivo. -->
         <p class="field">Plant science &amp; agronomy</p>
         <h1>Gustavo Akio Ogasawara</h1>
         <p class="intro">I study how plants keep time and how their circadian rhythms can help us make better decisions in agriculture.</p>
@@ -58,12 +69,82 @@
       <section id="research" aria-labelledby="research-heading">
         <h2 id="research-heading">Research</h2>
         <div>
-          <!-- EDITAR: apresentação da pesquisa e publicação em destaque. -->
           <p>I am an agronomist with a PhD in Biochemistry from the University of São Paulo (IQ-USP). My research explores how the plant circadian clock shapes herbicide responses, including how sensitivity to glyphosate varies with application time. During my doctorate, I worked with the Dodd Lab at the John Innes Centre in Norwich, UK.</p>
+          <p>My broader interests include plant physiology, genetics, crop improvement, biotechnology, phytopathology and chronobiology, with an emphasis on translating experimental findings into more effective agricultural practices.</p>
+        </div>
+      </section>
+
+      <section id="experience" aria-labelledby="experience-heading">
+        <h2 id="experience-heading">Professional experience</h2>
+        <div>
+          <div class="job">
+            <h3>Jun 2021 – Aug 2026 · Institute of Chemistry, University of São Paulo (IQ-USP)</h3>
+            <p class="meta">São Paulo, Brazil · PhD researcher · CNPq scholarship</p>
+            <p>Doctoral research in Biochemistry, investigating the chronobiology of herbicides in Arabidopsis and sorghum.</p>
+          </div>
+          <div class="job">
+            <h3>Nov 2024 – May 2025 · John Innes Centre</h3>
+            <p class="meta">Norwich, United Kingdom · Visiting researcher · CAPES/PDSE scholarship</p>
+            <p>Research on the use of agrochemicals in circadian agriculture during a doctoral research placement abroad.</p>
+          </div>
+          <div class="job">
+            <h3>Jun 2013 – May 2015 · Agronomic Institute of Campinas (IAC)</h3>
+            <p class="meta">Campinas, Brazil · MSc researcher · CNPq scholarship</p>
+            <p>Research in plant breeding, focusing on diterpenes in coffee at the “Alcides Carvalho” Coffee Centre.</p>
+          </div>
+          <div class="job">
+            <h3>Jan 2010 – Jun 2013 · ESALQ / BASF / UNICAMP</h3>
+            <p class="meta">Piracicaba, Brazil · Research technical assistant</p>
+            <p>Planning and conducting experiments with potato, tomato, onion, lettuce, grape, coffee and sugarcane crops.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="education" aria-labelledby="education-heading">
+        <h2 id="education-heading">Education</h2>
+        <div>
+          <div class="degree">
+            <h3>PhD in Science (Biochemistry) · 2026</h3>
+            <p>Institute of Chemistry, University of São Paulo (IQ-USP), Brazil.</p>
+          </div>
+          <div class="degree">
+            <h3>MSc in Genetics, Plant Breeding and Biotechnology · 2015</h3>
+            <p>Agronomic Institute of Campinas (IAC), Brazil.</p>
+          </div>
+          <div class="degree">
+            <h3>BSc in Agricultural Engineering (Agronomy) · 2009</h3>
+            <p>Luiz de Queiroz College of Agriculture, University of São Paulo (ESALQ/USP), Brazil.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" aria-labelledby="skills-heading">
+        <h2 id="skills-heading">Skills &amp; competencies</h2>
+        <div>
+          <ul class="plain-list">
+            <li>Advanced English; intermediate Spanish; basic Italian</li>
+            <li>Linux and R data analysis</li>
+            <li>Image and video editing</li>
+            <li>Access to scientific databases</li>
+            <li>Laboratory and information security</li>
+            <li>Laboratory techniques and microbiological culture</li>
+            <li>RT-qPCR, HPLC and spectrophotometry</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="publications" aria-labelledby="publications-heading">
+        <h2 id="publications-heading">Selected publications</h2>
+        <div>
           <article>
             <h3>Using plant circadian programs to optimize agrochemical use</h3>
-            <p class="meta">Gustavo Akio Ogasawara, Carlos Takeshi Hotta and Antony N. Dodd · <i>New Phytologist</i> · 2025</p>
+            <p class="meta">Ogasawara, G. A., Hotta, C. T. &amp; Dodd, A. N. (2025). <i>New Phytologist</i>, 247, 2557–2563.</p>
             <a href="https://doi.org/10.1111/nph.70346">Read the article</a>
+          </article>
+          <article>
+            <h3>Control of pineapple disease of sugarcane through in-furrow fungicide spray application in seedpieces</h3>
+            <p class="meta">Chapola, R. A. G., Ogasawara, G. A., Jans, B. &amp; Masollari, R. S. N. (2014). <i>Ciência Rural</i>, 44(2).</p>
+            <a href="https://doi.org/10.1590/S0103-84782014000200001">Read the article</a>
           </article>
         </div>
       </section>
@@ -71,15 +152,14 @@
       <section id="contact" aria-labelledby="contact-heading">
         <h2 id="contact-heading">CV &amp; contact</h2>
         <div>
+          <p class="contact-line">Campinas, Brazil · Non-smoker · Brazilian driving licence (A/B)</p>
+          <p class="contact-line">Email: <a href="mailto:gustavo.ogasawara@alumni.usp.br">gustavo.ogasawara@alumni.usp.br</a></p>
+          <p class="contact-line">Phone: <a href="tel:+5519991110223">+55 (19) 99111-0223</a></p>
           <ul class="links">
             <li><a href="https://orcid.org/0000-0001-9417-5001">ORCID</a></li>
-            <!-- EDITAR: retire as marcas de comentário das linhas abaixo após inserir seus dados.
-            <li><a href="cv.pdf">Download CV (PDF)</a></li>
-            <li><a href="https://lattes.cnpq.br/SEU_ID">Lattes CV</a></li>
-            <li><a href="mailto:SEU_EMAIL">Email</a></li>
-            Se incluir o CV, envie o arquivo cv.pdf junto com index.html para o GitHub.
-            -->
+            <li><a href="https://instagram.com/gojonnes">@gojonnes</a></li>
           </ul>
+          <p>Musician (guitar and vocals).</p>
         </div>
       </section>
     </main>
